@@ -1,0 +1,26 @@
+onboarding = false
+
+[keys]
+prefix = "backtick"
+
+[experimental]
+kitty_graphics = true
+
+[ui.toast]
+delivery = "system"
+[[keys.command]]
+key = "prefix+f"
+type = "plugin_action"
+command = "herdr-file-viewer.open-file-viewer"
+
+[[keys.command]]
+key = "prefix+y"
+type = "plugin_action"
+command = "persiyanov.reviewr.toggle"
+
+[ui]
+status_indicators = "symbols"
+
+[theme]
+name = "catppuccin-latte"
+auto_switch = false
