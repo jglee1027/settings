@@ -2,6 +2,8 @@ onboarding = false
 
 [keys]
 prefix = "backtick"
+last_pane = "prefix+l"
+focus_pane_right = "prefix+right"
 
 [experimental]
 kitty_graphics = true
