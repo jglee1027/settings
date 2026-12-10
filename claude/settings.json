@@ -26,6 +26,19 @@
     ],
     "defaultMode": "dontAsk"
   },
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash ~/.claude/hooks/session-title.sh 2>/dev/null || true",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  },
   "statusLine": {
     "type": "command",
     "command": "/home/prince/.claude/statusline-command.sh"

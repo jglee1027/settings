@@ -53,6 +53,7 @@ echo_end() {
 echo_begin claude
 diff_cp "$settings_path"/claude/settings.json ~/.claude/settings.json
 diff_cp "$settings_path"/claude/statusline-command.sh ~/.claude/statusline-command.sh
+diff_cp "$settings_path"/claude/hooks/session-title.sh ~/.claude/hooks/session-title.sh
 echo_end claude
 
 echo_begin emacs
